@@ -113,5 +113,6 @@ window.SUIVI = {
     { date: "2026-11-27", heures: 2, note: "Stats Santé Gard pour Anne  + Vérification" },
     { date: "2026-11-19", heures: 1, note: "Discussion du prochain article avec Delphine et Anne + voir si c'est faisable" },
     { date: "2026-11-20", min: 20, note: "Vérification secteur santé chiffres de l'article Santé" },
+    { date: "2026-11-27", heures: 2, note: "PPT secteur jouet pour Delphine" },
   ],
 };
