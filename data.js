@@ -115,5 +115,6 @@ window.SUIVI = {
     { date: "2026-11-20", min: 20, note: "Vérification secteur santé chiffres de l'article Santé" },
     { date: "2026-11-27", heures: 2, note: "PPT secteur jouet pour Delphine" },
     { date: "2026-11-28", heures: 4, note: "Changement code et template en Arial" },
+    { date: "2026-11-29", heures: 2.5, note: "Regroupement de toutes les requêtes SQL" },
   ],
 };
