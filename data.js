@@ -110,5 +110,6 @@ window.SUIVI = {
     { date: "2026-11-18", heures: 1.5, note: "Requête SQL comptes confidentiels" },
     { date: "2026-11-19", heures: 1, note: "Requête SQL comptes confidentiels aves les champs habituels" },
     { date: "2026-11-20", heures: 1, note: "Étude de la faisabilité suite au mail d'Anne sur le taux de procédure + demande à François" },
+    { date: "2026-11-27", heures: 2, note: "Stats Santé Gard pour Anne  + Vérification" },
   ],
 };
