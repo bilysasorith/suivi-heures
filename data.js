@@ -116,5 +116,6 @@ window.SUIVI = {
     { date: "2026-11-27", heures: 2, note: "PPT secteur jouet pour Delphine" },
     { date: "2026-11-28", heures: 4, note: "Changement code et template en Arial" },
     { date: "2026-11-29", heures: 2.5, note: "Regroupement de toutes les requêtes SQL" },
+    { date: "2026-12-01", heures: 3, note: "Stats Novembre 2026" },
   ],
 };
