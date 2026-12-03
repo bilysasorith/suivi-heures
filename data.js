@@ -117,5 +117,6 @@ window.SUIVI = {
     { date: "2026-11-28", heures: 4, note: "Changement code et template en Arial" },
     { date: "2026-11-29", heures: 2.5, note: "Regroupement de toutes les requêtes SQL" },
     { date: "2026-12-01", heures: 3, note: "Stats Novembre 2026" },
+    { date: "2026-12-02", min: 20, note: "Vérification des chiffres" },
   ],
 };
