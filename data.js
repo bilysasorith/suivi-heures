@@ -119,5 +119,6 @@ window.SUIVI = {
     { date: "2026-12-01", heures: 3, note: "Stats Novembre 2026" },
     { date: "2026-12-02", min: 20, note: "Vérification des chiffres" },
     { date: "2026-12-03", heures: 1.5, note: "Requête SQL SteMission modifié" },
+    { date: "2026-12-03", min: 30, note: "Requête SQL Jérôme + Mail" },
   ],
 };
