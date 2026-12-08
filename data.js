@@ -125,5 +125,6 @@ window.SUIVI = {
     { date: "2026-12-06", heures: 1, note: "Connexion/Setup à la base de données judiciaire" },
     { date: "2026-12-04", heures: 4, note: "PPT régions + départements + vérification" },
     { date: "2026-12-08", heures: 1.5, note: "Réponse à Anne pour les PCL + Extraction" },
+    { date: "2026-12-08", heures: 1.5, note: "Amélioration du script (rangement dossier outputs)" },
   ],
 };
