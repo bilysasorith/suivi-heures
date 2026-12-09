@@ -127,5 +127,6 @@ window.SUIVI = {
     { date: "2026-12-08", heures: 1.5, note: "Réponse à Anne pour les PCL + Extraction" },
     { date: "2026-12-08", heures: 1.5, note: "Amélioration du script (rangement dossier outputs)" },
     { date: "2026-12-09", heures: 1, note: "Inscriptions privilèges sécurité sociale pour Philippe de Janvier 2026 à Nov 2026" },
+    { date: "2026-12-09", heures: 1, note: "Note méthodologique pour Anne" },
   ],
 };
