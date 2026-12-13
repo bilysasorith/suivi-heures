@@ -131,5 +131,6 @@ window.SUIVI = {
     { date: "2026-12-09", heures: 1, note: "Secteur jouet Gard" },
     { date: "2026-12-10", heures: 1.5, note: "Note méthodologique" },
     { date: "2026-12-11", heures: 1.5, note: "Note méthodologique suite au retour de Philippe" },
+    { date: "2026-12-11", heures: 1.5, note: "Visio CNGTC rattrapage + Appel avec JB + Modification excel" },
   ],
 };
