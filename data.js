@@ -129,5 +129,6 @@ window.SUIVI = {
     { date: "2026-12-09", heures: 1, note: "Inscriptions privilèges sécurité sociale pour Philippe de Janvier 2026 à Nov 2026" },
     { date: "2026-12-09", heures: 1, note: "Note méthodologique pour Anne" },
     { date: "2026-12-09", heures: 1, note: "Secteur jouet Gard" },
+    { date: "2026-12-10", heures: 1.5, note: "Note méthodologique" },
   ],
 };
