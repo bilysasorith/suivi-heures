@@ -136,5 +136,6 @@ window.SUIVI = {
     { date: "2026-12-17", heures: 6, note: "Script + préparation atelier" },
     { date: "2026-12-18", heures: 1, note: "Transport" },
     { date: "2026-12-18", heures: 3, note: "Site présentiel" },
+    { date: "2026-12-19", heures: 3, note: "Zoom NAF" },
   ],
 };
