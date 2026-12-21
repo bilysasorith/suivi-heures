@@ -139,5 +139,6 @@ window.SUIVI = {
     { date: "2026-12-19", heures: 3, note: "Zoom NAF" },
     { date: "2026-12-18", heures: 3, note: "Script" },
     { date: "2026-12-19", heures: 3, note: "Dossier à trier + Divergences" },
+    { date: "2026-12-20", heures: 6, note: "Préparation atelier 2 + ZIP + PPT + Test pour avoir un dossier commun" },
   ],
 };
