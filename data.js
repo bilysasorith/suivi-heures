@@ -133,5 +133,6 @@ window.SUIVI = {
     { date: "2026-12-11", heures: 1.5, note: "Note méthodologique suite au retour de Philippe" },
     { date: "2026-12-11", heures: 1.5, note: "Visio CNGTC rattrapage + Appel avec JB + Modification excel" },
     { date: "2026-12-16", min: 30, note: "Réponse mail + préparation atelier" },
+    { date: "2026-12-17", heures: 6, note: "Script + préparation atelier" },
   ],
 };
