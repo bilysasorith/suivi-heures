@@ -141,5 +141,6 @@ window.SUIVI = {
     { date: "2026-12-19", heures: 3, note: "Dossier à trier + Divergences" },
     { date: "2026-12-20", heures: 6, note: "Préparation atelier 2 + ZIP + PPT + Test pour avoir un dossier commun" },
     { date: "2026-12-15", heures: 5, note: "Refonte Interface" },
+    { date: "2026-12-14", heures: 1.5, note: "Jean Baptiste Correction Excel" },
   ],
 };
