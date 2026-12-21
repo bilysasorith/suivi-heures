@@ -135,5 +135,6 @@ window.SUIVI = {
     { date: "2026-12-16", min: 30, note: "Réponse mail + préparation atelier" },
     { date: "2026-12-17", heures: 6, note: "Script + préparation atelier" },
     { date: "2026-12-18", heures: 1, note: "Transport" },
+    { date: "2026-12-18", heures: 3, note: "Site présentiel" },
   ],
 };
